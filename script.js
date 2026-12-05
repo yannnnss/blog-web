@@ -36,9 +36,9 @@ const links = {
   twitter: `https://x.com/intent/post?text=${title}&url=${url}`,
   whatsapp: `https://wa.me/?text=${title}%20${url}`
 };
-
+  if (links[platform]){window.open(links[platform], '_blank', 'noopener');
+  }
 }
-
 function copyLink(){
   navigator.clipboard.writeText(window.location.href).then(() => {
     showToast('Tautan disalin!');
